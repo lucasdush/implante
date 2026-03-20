@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cursos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>Cursos</h2>
+</header>
+
+<main>
+  <!-- Filtro de categorias -->
+  <div class="filtro">
+    <button onclick="filtrar('Todos')">Todos</button>
+    <button onclick="filtrar('Cursos')">Cursos</button>
+    <button onclick="filtrar('Eventos')">Eventos</button>
+    <button onclick="filtrar('Vagas')">Vagas</button>
+    <button onclick="filtrar('Workshops')">Workshops</button>
+  </div>
+
+  <!-- Feed dinâmico -->
+  <div id="feed"></div>
+
+  <a href="index.html"><button>Voltar</button></a>
+</main>
+
+<footer>
+  <button>Home</button>
+  <button>Buscar</button>
+  <button>Salvos</button>
+  <button>Perfil</button>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

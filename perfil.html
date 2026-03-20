@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Perfil do Estudante</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>Meu Perfil</h2>
+</header>
+
+<main>
+  <!-- Avatar e Nome -->
+  <div class="card" style="text-align:center;">
+    <img src="avatar-placeholder.png" alt="Avatar" class="avatar">
+    <h3>João Silva</h3>
+    <button onclick="editarPerfil()">Editar Perfil</button>
+  </div>
+
+  <!-- Contadores -->
+  <div class="card">
+    <p><b>Oportunidades Visualizadas:</b> <span id="contadorVisualizados">0</span></p>
+    <p><b>Oportunidades Inscritas:</b> <span id="contadorInscritos">0</span></p>
+  </div>
+
+  <!-- Lista de oportunidades salvas -->
+  <h3>Oportunidades Salvas</h3>
+  <div id="salvos"></div>
+</main>
+
+<footer>
+  <button>Home</button>
+  <button>Buscar</button>
+  <button>Salvos</button>
+  <button>Perfil</button>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

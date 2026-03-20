@@ -1,0 +1,35 @@
+/* Reset básico */
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: Arial,sans-serif; background:#f0f2f5; color:#333; line-height:1.6; }
+
+/* Cabeçalho */
+header { background:#4a90e2; color:#fff; padding:15px 20px; display:flex; justify-content:space-between; align-items:center; box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+header h2 { font-size:1.5rem;}
+header span { font-size:1.2rem; cursor:pointer;}
+
+/* Área principal */
+main { padding:20px; }
+h3 { color:#4a90e2; margin-bottom:10px; }
+p, small { color:#555; }
+
+/* Cartões */
+.card { background:#fff; padding:15px 20px; margin-bottom:15px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1); border:1px solid #e0e0e0; transition: transform 0.2s, box-shadow 0.2s;}
+.card:hover { transform:translateY(-3px); box-shadow:0 4px 12px rgba(0,0,0,0.15); }
+.detalhe img { width:80px; height:80px; margin-bottom:15px; }
+.avatar { width:80px; height:80px; border-radius:50%; margin-bottom:10px; }
+
+/* Botões */
+button { padding:10px 20px; margin-top:10px; cursor:pointer; background-color:#4a90e2; color:#fff; border:none; border-radius:5px; font-weight:bold; transition: background 0.3s, transform 0.2s;}
+button:hover { background-color:#357abd; transform:translateY(-2px);}
+a button { text-decoration:none; }
+
+/* Rodapé */
+footer { position:fixed; bottom:0; width:100%; background:#fff; display:flex; justify-content:space-around; padding:10px 0; border-top:1px solid #ddd; box-shadow:0 -2px 5px rgba(0,0,0,0.05);}
+footer button { background:none; color:#4a90e2; font-weight:bold; padding:8px 12px;}
+footer button:hover { color:#357abd; transform:translateY(-2px); }
+
+/* Responsividade */
+@media (max-width:600px) {
+  header, main, footer { padding:10px; }
+  button { width:100%; text-align:center; }
+}
